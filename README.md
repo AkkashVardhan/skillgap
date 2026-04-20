@@ -1,20 +1,214 @@
-<<<<<<< HEAD
-# React + Vite
+# SkillGap Pro 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> An AI-powered career readiness app that identifies the gap between your current skills and your dream job — and gives you a personalised roadmap to close it.
 
-Currently, two official plugins are available:
+![SkillGap Pro](https://img.shields.io/badge/Built%20with-React-61DAFB?style=flat-square&logo=react)
+![Firebase](https://img.shields.io/badge/Database-Firebase-FFCA28?style=flat-square&logo=firebase)
+![TailwindCSS](https://img.shields.io/badge/Styled%20with-Tailwind-38BDF8?style=flat-square&logo=tailwindcss)
+![Groq](https://img.shields.io/badge/AI-Groq%20LLaMA%203.3-F55036?style=flat-square)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🎯 My Skills Tab
+- Add all your current skills
+- Select a target role from 8 career paths
+- Instantly see which skills match ✅ and which are missing ❌
+- Visual **Skill Radar Chart** showing your coverage
+- Real-time **readiness percentage**
 
-## Expanding the ESLint configuration
+### 🤖 AI Analysis Tab
+- AI-powered **readiness score** (0–100%)
+- Personalised **career verdict**
+- Your top **strengths** highlighted
+- Full list of **skill gaps** to close
+- One actionable **career tip**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Skill_Gap
->>>>>>> 1a6c50b7556b930e6e2b53d32a51501a1a72fcaa
+### 🗺️ Roadmap Tab
+- Step-by-step **learning plan** for every missing skill
+- Priority levels — **High / Medium / Low**
+- **Time estimates** for each skill
+- **Free learning resources** recommended per skill
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | React 18 + Vite |
+| Styling | Tailwind CSS |
+| Auth & Database | Firebase (Auth + Firestore) |
+| AI Engine | Groq API (LLaMA 3.3 70B) |
+| Backend Proxy | Express.js |
+
+---
+
+## 📁 Project Structure
+
+```
+SKILLGAP/
+├── src/
+│   ├── components/
+│   │   └── ProtectedRoute.jsx
+│   ├── context/
+│   │   └── AuthContext.jsx
+│   ├── pages/
+│   │   ├── Dashboard.jsx
+│   │   ├── Login.jsx
+│   │   └── Signup.jsx
+│   ├── services/
+│   │   └── firebase.js
+│   ├── App.jsx
+│   └── main.jsx
+├── server/
+│   ├── server.js
+│   ├── package.json
+│   └── .env
+├── .env
+├── vite.config.js
+├── tailwind.config.js
+└── package.json
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+
+- A Firebase project
+- A free Groq API key
+
+---
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/yourusername/skillgap.git
+cd skillgap
+```
+
+### 2️⃣ Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3️⃣ Install server dependencies
+
+```bash
+cd server
+npm install
+cd ..
+```
+
+### 4️⃣ Set up environment variables
+
+Create a `.env` file in the **project root**:
+
+```env
+# No variables needed here for frontend (Firebase config is in firebase.js)
+```
+
+Create a `.env` file inside the **server/** folder:
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+PORT=3001
+```
+
+> 🔑 Get your free Groq API key at [console.groq.com](https://console.groq.com)
+
+### 5️⃣ Configure Firebase
+
+Open `src/services/firebase.js` and replace with your Firebase project config:
+
+```js
+const firebaseConfig = {
+  apiKey: "your-api-key",
+  authDomain: "your-app.firebaseapp.com",
+  projectId: "your-project-id",
+  storageBucket: "your-app.firebasestorage.app",
+  messagingSenderId: "your-sender-id",
+  appId: "your-app-id",
+};
+```
+
+> 🔥 Get your config from [Firebase Console](https://console.firebase.google.com)
+
+---
+
+### 6️⃣ Run the app
+
+Open **two terminals** side by side:
+
+**Terminal 1 — React frontend:**
+```bash
+npm run dev
+```
+
+**Terminal 2 — Express API server:**
+```bash
+cd server
+node server.js
+```
+
+### 7️⃣ Open in browser
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🎭 Supported Career Roles
+
+| Role | Icon |
+|------|------|
+| Frontend Developer | ⚡ |
+| Backend Developer | 🔧 |
+| Data Scientist | 📊 |
+| DevOps Engineer | ☁️ |
+| UI/UX Designer | 🎨 |
+| Full Stack Developer | 🚀 |
+| ML Engineer | 🤖 |
+| Cybersecurity Analyst | 🔐 |
+
+---
+
+## 🔐 Authentication
+
+SkillGap Pro uses **Firebase Authentication** with email/password. Each user's skills, role, and AI analysis are saved privately to their own Firestore document.
+
+---
+
+## 📦 Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start the React frontend |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview production build |
+| `cd server && node server.js` | Start the API proxy server |
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
+
+---
+
+## 📄 License
+
+MIT License — feel free to use this project for personal or commercial use.
+
+---
+
+## 👨‍💻 Author
+
+**Akkash Vardhan S**
+
+Built with ❤️ using React, Firebase, Tailwind CSS, and Groq AI.
